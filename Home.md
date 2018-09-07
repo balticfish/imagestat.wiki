@@ -4,6 +4,11 @@
 
 The image is first analyzed by a consecutive application of elliptical masks of increasing area. When the second moments' derivatives are minimized, the code will determine optimal mask sizes and perform a final calculation. The method proved to be effective even on noisy images (without background subtraction), however, the user will have to adjust the step and mask sizes. The main signal has to be close to uniform or Gaussian; when significant segmentation is present, one has to adjust the initial mask size. Default parameters fit mostly clean Gaussian images with minor noise and segmentation. 
 
+**Usage**
+`python image.py`
+<p>
+If need, adjust the parameters in parameters.py
+
 **Method**
 
 Let our image be defined as (a contribution of a "clean" function plus a noise term):<p>
@@ -19,6 +24,3 @@ Now consider a derivative: <p>
 
 When a is large enough,<p> <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{d}{da}\langle&space;xx&space;\rangle_0&space;=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{d}{da}\langle&space;xx&space;\rangle_0&space;=&space;0" title="\frac{d}{da}\langle xx \rangle_0 = 0" /></a>, therefore the condition<p> <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{d}{da}\langle&space;xx&space;\rangle&space;=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{d}{da}\langle&space;xx&space;\rangle&space;=&space;0" title="\frac{d}{da}\langle xx \rangle = 0" /></a> minimizes the noise contribution <a href="https://www.codecogs.com/eqnedit.php?latex=\langle&space;xx&space;\rangle_\zeta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\langle&space;xx&space;\rangle_\zeta" title="\langle xx \rangle_\zeta" /></a>
 <p>
-**Usage**
-`python image.py`<p>
-If need, adjust the parameters in parameters.py
