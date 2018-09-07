@@ -4,7 +4,7 @@
 
 The image is first analyzed by a consecutive application of elliptical masks of increasing area. When the second moments' derivatives are minimized, the code will determine optimal mask sizes and perform a final calculation. The method proved to be effective even on noisy images (without background subtraction), however, the user will have to adjust the step and mask sizes. The main signal has to be close to uniform or Gaussian; when significant segmentation is present, one has to adjust the initial mask size. Default parameters fit mostly clean Gaussian images with minor noise and segmentation. 
 
-**Usage**
+**Usage**<p>
 `python image.py`
 <p>
 If need, adjust the parameters in parameters.py
